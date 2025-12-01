@@ -72,12 +72,6 @@ Whether you're building a team project, pair programming, or testing snippets wi
 
 ---
 
-## 🚀 Setup Instructions
 
-### 1. Clone this repository
-
-```bash
-git clone https://github.com/IshwariGadewar/CollabifyAI.git
-cd CollabifyAI
 
 
